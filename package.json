@@ -1,0 +1,21 @@
+{
+  "name": "yutian-li-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource/instrument-serif": "^5.2.0",
+    "@mdit/plugin-katex": "^0.23.0",
+    "katex": "^0.16.0",
+    "markdown-it": "^14.0.0",
+    "yaml": "^2.0.0"
+  }
+}

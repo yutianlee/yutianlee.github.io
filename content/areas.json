@@ -1,0 +1,70 @@
+[
+  {
+    "id": "classical-analysis",
+    "title": "Classical analysis",
+    "summary": "Orthogonal polynomials, special functions, and the asymptotic methods that connect them.",
+    "description": "How do families of special functions change when a degree or parameter becomes large? I use asymptotic methods to study their zeros, turning points, and the connection between different regimes.",
+    "themes": [
+      {"title": "Orthogonal polynomials", "text": "Asymptotic formulas for polynomials and their zeros from three-term recurrence relations."},
+      {"title": "Turning-point asymptotics", "text": "Uniform Airy expansions for Ramanujan’s function and related asymptotic limits."},
+      {"title": "Painlevé equations", "text": "Connections among initial data, poles, zeros, and the behavior of real solutions at infinity."}
+    ]
+  },
+  {
+    "id": "spectral-theory",
+    "title": "Spectral theory",
+    "group": "Partial differential equations",
+    "summary": "Eigenvalues, eigenfunctions, and what they reveal about the shape of a domain.",
+    "description": "The spectrum of a differential operator records the frequencies a domain can sustain. I study how domain geometry and boundary conditions govern these frequencies and the shapes of their eigenfunctions.",
+    "themes": [
+      {"title": "Eigenvalue counting", "text": "Pólya inequalities and finite-energy comparisons with the leading Weyl term."},
+      {"title": "Spectral geometry", "text": "How the spectrum changes when a boundary moves or a domain acquires a hole."},
+      {"title": "Neumann eigenfunctions", "text": "Where low-frequency modes attain extrema and what the domain tells us about their critical points."}
+    ]
+  },
+  {
+    "id": "subelliptic-operators",
+    "title": "Subelliptic operators",
+    "group": "Partial differential equations",
+    "summary": "Heat kernels and geometry when diffusion acts directly in only some directions.",
+    "description": "A sum of squares of vector fields can spread heat through directions absent from the individual fields. I study the relationship between that mechanism, sub-Riemannian geometry, and heat-kernel asymptotics.",
+    "themes": [
+      {"title": "Heisenberg and Grushin models", "text": "Explicit kernels for operators whose diffusion directions generate the remaining directions through commutators."},
+      {"title": "Short-time heat propagation", "text": "How the rate and prefactor of a heat kernel reflect the geometry of paths between points."},
+      {"title": "Sub-Riemannian geodesics", "text": "Shortest paths under constraints on the allowed directions of motion."}
+    ]
+  },
+  {
+    "id": "number-theory",
+    "title": "Number theory",
+    "summary": "Congruences for finite sums, hypergeometric identities, and arithmetic properties of special polynomials.",
+    "description": "Finite sums built from binomial coefficients can satisfy congruences modulo unexpectedly high powers of a prime. I study how exact summation and local arithmetic explain these divisibilities.",
+    "themes": [
+      {"title": "Supercongruences", "text": "Divisibility of finite sums by high prime powers and its dependence on the parameters."},
+      {"title": "Apéry-like polynomials", "text": "Weighted bilinear identities that express polynomial sums through their endpoint values."},
+      {"title": "Finite hypergeometric sums", "text": "Transformations that connect combinatorial sums to arithmetic evaluations."}
+    ]
+  },
+  {
+    "id": "scientific-computing",
+    "title": "Scientific computing",
+    "summary": "Numerical methods for nonlocal equations, eigenvalue problems, and constrained PDEs.",
+    "description": "I develop and analyze numerical methods for differential equations whose solutions are governed by nonlocal interactions or inequality constraints. Stability, error estimates, and practical cost matter together.",
+    "themes": [
+      {"title": "Fractional diffusion", "text": "High-order finite differences for tempered fractional operators and their time-dependent equations."},
+      {"title": "Numerical eigenvalues", "text": "Computing spectra to test analytic bounds and explore how eigenfunctions depend on geometry."},
+      {"title": "Constrained computation", "text": "Finite elements and splitting methods for parabolic complementarity problems."}
+    ]
+  },
+  {
+    "id": "mathematical-finance",
+    "title": "Mathematical finance",
+    "summary": "Option-pricing equations, optimal stopping, and models with jumps or stochastic volatility.",
+    "description": "Pricing derivatives leads to questions about nonlocal diffusion, free boundaries, and numerical approximation. I work on equations and algorithms that arise when prices can jump or a contract allows early exercise.",
+    "themes": [
+      {"title": "American options", "text": "Early exercise as an obstacle problem, with the exercise boundary determined by the pricing equation."},
+      {"title": "Lévy models", "text": "Pricing with jump processes and the fractional operators that describe their generators."},
+      {"title": "Numerical pricing", "text": "Discretization and solver design for models with nonlocal effects or inequality constraints."}
+    ]
+  }
+]

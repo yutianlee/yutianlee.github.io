@@ -1,0 +1,45 @@
+{
+  "polya-shells": {
+    "version": "arXiv:2610.27707v1",
+    "pdf": "papers/polya-shells/paper.pdf",
+    "latex": "papers/polya-shells/latex"
+  },
+  "neumann-balls": {
+    "version": "arXiv:2607.25958v3",
+    "pdf": "papers/neumann-balls/paper.pdf",
+    "latex": "papers/neumann-balls/latex",
+    "code": "papers/neumann-balls/latex/anc"
+  },
+  "apery-supercongruences": {
+    "version": "arXiv:2609.28098v1",
+    "pdf": "papers/apery-supercongruences/paper.pdf",
+    "latex": "papers/apery-supercongruences/latex"
+  },
+  "ramanujan-airy": {
+    "version": "arXiv:2607.27504v2",
+    "pdf": "papers/ramanujan-airy/paper.pdf",
+    "latex": "papers/ramanujan-airy/latex",
+    "code": "papers/ramanujan-airy/latex/anc"
+  },
+  "painleve-zeros": {
+    "version": "arXiv:2506.03648v1",
+    "pdf": "papers/painleve-zeros/paper.pdf",
+    "latex": "papers/painleve-zeros/latex"
+  },
+  "continuous-hahn": {
+    "version": "arXiv:1906.03521v1",
+    "pdf": "papers/continuous-hahn/paper.pdf",
+    "latex": "papers/continuous-hahn/latex"
+  },
+  "fractional-differences": {
+    "version": "Author revision",
+    "pdf": "papers/fractional-differences/paper.pdf",
+    "latex": "papers/fractional-differences/latex",
+    "code": "papers/fractional-differences/code"
+  },
+  "subelliptic-heat": {
+    "version": "Author manuscript",
+    "pdf": "papers/subelliptic-heat/paper.pdf",
+    "latex": "papers/subelliptic-heat/latex"
+  }
+}

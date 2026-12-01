@@ -1,0 +1,159 @@
+[
+  {
+    "id": "polya-shells",
+    "title": "Pólya’s conjecture for Dirichlet eigenvalues of spherical shells and Aharonov–Bohm annuli",
+    "authors": "Yutian Li",
+    "venue": "arXiv:2610.27707",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["spectral-theory"],
+    "project": "polya-eigenvalue-bounds",
+    "arxiv": "https://arxiv.org/abs/2610.27707",
+    "results": [
+      "For a spherical shell in any dimension $d\\geq 2$ and at each positive energy, the Dirichlet eigenvalue count, with multiplicity and including the endpoint, is strictly below the leading Weyl term. The bound holds for every ratio of the inner and outer radii.",
+      "The proof estimates a lattice count built from the radial action. In two dimensions it also gives the strict inequality for Aharonov–Bohm annuli at arbitrary flux."
+    ],
+    "url": "https://arxiv.org/abs/2610.27707"
+  },
+  {
+    "id": "neumann-balls",
+    "title": "Pólya’s conjecture for the Neumann eigenvalues on Euclidean balls",
+    "authors": "Yutian Li",
+    "venue": "arXiv:2607.25958",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["spectral-theory"],
+    "project": "polya-eigenvalue-bounds",
+    "arxiv": "https://arxiv.org/abs/2607.25958",
+    "results": [
+      "For every Euclidean ball in dimension $d\\geq 2$, the number of Neumann eigenvalues strictly below a given energy is at least the leading Weyl term at that energy.",
+      "Separation of variables gives a Dini condition on the radial Bessel functions. The proof combines variational bounds at low and intermediate energies with a phase estimate at high energy."
+    ],
+    "url": "https://arxiv.org/abs/2607.25958"
+  },
+  {
+    "id": "apery-supercongruences",
+    "title": "Weighted bilinear identities and supercongruences for Apéry-like polynomials",
+    "authors": "Yu-Tian Li and Zhi-Hong Sun",
+    "venue": "arXiv:2609.28098",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["number-theory"],
+    "project": "apery-supercongruences",
+    "arxiv": "https://arxiv.org/abs/2609.28098",
+    "results": [
+      "The paper finds weighted summation identities for squares of two families of Apéry-like polynomials. The resulting formulas use consecutive endpoint values and, in some cases, lower weighted sums.",
+      "Combining these identities with $p$-adic expansions gives congruences modulo $p^3$ and $p^4$. A specialization proves a conjecture of Zhi-Hong Sun modulo $p^7$."
+    ],
+    "url": "https://arxiv.org/abs/2609.28098"
+  },
+  {
+    "id": "ramanujan-airy",
+    "title": "Uniform Airy expansions for Ramanujan’s function and the Stieltjes–Wigert edge kernel",
+    "authors": "Yu-Tian Li",
+    "venue": "arXiv:2607.27504",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["classical-analysis"],
+    "project": "ramanujan-airy-asymptotics",
+    "arxiv": "https://arxiv.org/abs/2607.27504",
+    "results": [
+      "As $q\\uparrow 1$, the paper obtains a uniform Airy expansion for the scaled Ramanujan function $A_q(\\sqrt q\\,x)$ in a fixed complex neighborhood of $x=1/4$. The remainder is controlled at Airy zeros, which permits an expansion for each fixed positive zero of $A_q$.",
+      "It also computes the first correction to the Airy limit of the Stieltjes–Wigert edge kernel, with uniform control on compact sets including the diagonal."
+    ],
+    "url": "https://arxiv.org/abs/2607.27504"
+  },
+  {
+    "id": "painleve-zeros",
+    "title": "Classification of the real Painlevé I transcendents by zeros and connection problems: An asymptotic study",
+    "authors": "Yan Huang, Yu-Tian Li, and Wen-Gao Long",
+    "venue": "Studies in Applied Mathematics 156, e70234",
+    "year": 2026,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "painleve-i-zero-classification",
+    "arxiv": "https://arxiv.org/abs/2506.03648",
+    "results": [
+      "The paper starts with a real zero of a Painlevé I solution and treats the derivative there as a large parameter. Complex WKB gives full asymptotic expansions of the Stokes multipliers associated with those data.",
+      "The expansions relate local data at a zero to the behavior of the real solution toward negative infinity. They give a classification in the large-derivative regime."
+    ],
+    "url": "https://doi.org/10.1111/sapm.70234"
+  },
+  {
+    "id": "american-admm",
+    "title": "A finite element-based inexact ADMM for parabolic linear complementarity problems in Hilbert space with applications to American option pricing",
+    "authors": "Haiming Song, Xin Wen, Yubo Zhou, and Yutian Li",
+    "venue": "Communications in Nonlinear Science and Numerical Simulation 161, 110183",
+    "year": 2026,
+    "type": "Journal article",
+    "areas": ["mathematical-finance", "scientific-computing"],
+    "project": "american-option-admm",
+    "results": [
+      "The right to exercise early gives American option values a payoff constraint. The paper studies the resulting parabolic linear complementarity problem in a Hilbert space.",
+      "It combines finite elements with an inexact alternating direction method of multipliers. The algorithm splits the discretized pricing equation from the payoff constraint, and numerical examples illustrate its use."
+    ],
+    "url": "https://doi.org/10.1016/j.cnsns.2026.110183"
+  },
+  {
+    "id": "continuous-hahn",
+    "title": "Asymptotic approximations of the continuous Hahn polynomials and their zeros",
+    "authors": "Li-Hua Cao, Yu-Tian Li, and Yu Lin",
+    "venue": "Journal of Approximation Theory 247, 32–47",
+    "year": 2019,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "continuous-hahn-asymptotics",
+    "arxiv": "https://arxiv.org/abs/1906.03521",
+    "results": [
+      "The three-term recurrence yields large-degree expansions for continuous Hahn polynomials. Uniform approximations for difference equations describe the transition between the oscillatory and nonoscillatory regions.",
+      "Matching those expansions in the complex plane gives asymptotic information about the zeros as the degree grows."
+    ],
+    "url": "https://doi.org/10.1016/j.jat.2019.07.001"
+  },
+  {
+    "id": "fractional-differences",
+    "title": "A high order finite difference method for tempered fractional diffusion equations with applications to the CGMY model",
+    "authors": "Xu Guo, Yutian Li, and Hong Wang",
+    "venue": "SIAM Journal on Scientific Computing 40, A3322–A3343",
+    "year": 2018,
+    "type": "Journal article",
+    "areas": ["scientific-computing", "mathematical-finance"],
+    "project": "tempered-fractional-diffusion",
+    "results": [
+      "Weighted and shifted Lubich differences give a stable scheme for space-tempered fractional diffusion with fourth-order spatial accuracy and second-order time accuracy. The paper also analyzes a fourth-order time scheme under a stability condition.",
+      "An alternating-direction scheme handles the two-dimensional problem. The CGMY pricing model illustrates how the method treats the nonlocal term generated by jumps."
+    ],
+    "url": "https://doi.org/10.1137/18M1172739"
+  },
+  {
+    "id": "subelliptic-heat",
+    "title": "Heat kernel asymptotic expansions for the Heisenberg sub-Laplacian and the Grushin operator",
+    "authors": "Der-Chen Chang and Yutian Li",
+    "venue": "Proceedings of the Royal Society A 471, 20140943",
+    "year": 2015,
+    "type": "Journal article",
+    "areas": ["subelliptic-operators"],
+    "project": "grushin-heisenberg-geometry",
+    "openText": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4353057/",
+    "results": [
+      "Saddle point analysis yields short-time heat-kernel expansions for the Heisenberg sub-Laplacian and the Grushin operator. The expansions distinguish endpoint configurations with different geodesic behavior.",
+      "The leading exponential term reflects the sub-Riemannian distance. The prefactor gives further information where the family of shortest paths changes."
+    ],
+    "url": "https://doi.org/10.1098/rspa.2014.0943"
+  },
+  {
+    "id": "grushin-geodesics",
+    "title": "SubRiemannian geodesics in the Grushin plane",
+    "authors": "Der-Chen Chang and Yutian Li",
+    "venue": "The Journal of Geometric Analysis 22, 800–826",
+    "year": 2012,
+    "type": "Journal article",
+    "areas": ["subelliptic-operators"],
+    "project": "grushin-heisenberg-geometry",
+    "results": [
+      "The paper determines the sub-Riemannian geodesics for the generalized Grushin plane, with directions generated by $\\partial_x$ and $x^k\\partial_y$ for each positive integer $k$.",
+      "The geodesics describe how motion in the missing direction is recovered along the singular line $x=0$, where the second field vanishes."
+    ],
+    "url": "https://doi.org/10.1007/s12220-011-9215-y"
+  }
+]

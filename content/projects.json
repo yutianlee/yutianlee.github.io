@@ -1,0 +1,50 @@
+[
+  {
+    "id": "polya-eigenvalue-bounds",
+    "title": "Pólya inequalities for Laplace eigenvalues",
+    "summary": "Finite-energy bounds for the eigenvalue counting functions of spherical shells and Euclidean balls.",
+    "repository": "polya-eigenvalue-bounds"
+  },
+  {
+    "id": "apery-supercongruences",
+    "title": "Supercongruences for Apéry-like polynomials",
+    "summary": "Exact summation identities reduce weighted polynomial sums to endpoint values, where divisibility by prime powers can be checked.",
+    "repository": "apery-supercongruences"
+  },
+  {
+    "id": "ramanujan-airy-asymptotics",
+    "title": "Airy expansions for Ramanujan’s function",
+    "summary": "Uniform turning-point asymptotics, positive zeros, and the first correction to the Stieltjes–Wigert edge kernel.",
+    "repository": "ramanujan-airy-asymptotics"
+  },
+  {
+    "id": "painleve-i-zero-classification",
+    "title": "Classifying real Painlevé I solutions by their zeros",
+    "summary": "The derivative at a real zero determines asymptotic information about a solution through its Stokes multipliers.",
+    "repository": "painleve-i-zero-classification"
+  },
+  {
+    "id": "american-option-admm",
+    "title": "Inexact ADMM for American options",
+    "summary": "A finite element method and a splitting algorithm for the inequality constraint imposed by early exercise.",
+    "repository": "american-option-admm"
+  },
+  {
+    "id": "continuous-hahn-asymptotics",
+    "title": "Asymptotics of continuous Hahn polynomials",
+    "summary": "A recurrence-based analysis of continuous Hahn polynomials and the locations of their zeros at large degree.",
+    "repository": "continuous-hahn-asymptotics"
+  },
+  {
+    "id": "tempered-fractional-diffusion",
+    "title": "High-order methods for tempered fractional diffusion",
+    "summary": "Finite difference schemes for nonlocal diffusion, with an application to option pricing under the CGMY jump model.",
+    "repository": "tempered-fractional-diffusion"
+  },
+  {
+    "id": "grushin-heisenberg-geometry",
+    "title": "Heat kernels and Grushin geodesics",
+    "summary": "Shortest constrained paths in the Grushin plane and the short-time diffusion they help explain in subelliptic models.",
+    "repository": "grushin-heisenberg-geometry"
+  }
+]
