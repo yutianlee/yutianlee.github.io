@@ -1,4 +1,14 @@
 {
+  "hot-spots-holder-domains": {
+    "version": "arXiv:2611.29324v3",
+    "pdf": "papers/hot-spots-holder-domains/paper.pdf",
+    "latex": "papers/hot-spots-holder-domains/latex"
+  },
+  "neumann-shells": {
+    "version": "arXiv:2610.31464v1",
+    "pdf": "papers/neumann-shells/paper.pdf",
+    "latex": "papers/neumann-shells/latex"
+  },
   "polya-shells": {
     "version": "arXiv:2610.27707v1",
     "pdf": "papers/polya-shells/paper.pdf",

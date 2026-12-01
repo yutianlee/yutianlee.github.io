@@ -6,6 +6,17 @@
     "repository": "polya-eigenvalue-bounds"
   },
   {
+    "id": "hot-spots-holder-domains",
+    "title": "Hot spots on planar Hölder domains",
+    "summary": "Boundary extrema of first Neumann eigenfunctions and the geometry of their coordinate maps.",
+    "repository": "hot-spots-holder-domains"
+  },
+  {
+    "id": "polygonal-faber-krahn",
+    "title": "The polygonal Faber–Krahn inequality",
+    "summary": "How the number of sides constrains the smallest Dirichlet eigenvalue of a polygon of given area."
+  },
+  {
     "id": "apery-supercongruences",
     "title": "Supercongruences for Apéry-like polynomials",
     "summary": "Exact summation identities reduce weighted polynomial sums to endpoint values, where divisibility by prime powers can be checked.",

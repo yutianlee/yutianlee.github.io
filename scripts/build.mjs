@@ -119,7 +119,8 @@ const publicationsById = indexById(publications, "paper");
 const projectsById = indexById(projects, "project");
 const repositoryNames = new Set();
 for (const project of projects) {
-  if (!slugPattern.test(project.repository) || repositoryNames.has(project.repository)) {
+  if (project.repository == null) continue;
+  if (typeof project.repository !== "string" || !slugPattern.test(project.repository) || repositoryNames.has(project.repository)) {
     throw new Error(`Use a unique GitHub repository name for ${project.id}.`);
   }
   repositoryNames.add(project.repository);

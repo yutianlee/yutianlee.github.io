@@ -18,7 +18,7 @@ Open [http://127.0.0.1:4173/](http://127.0.0.1:4173/). Refresh the browser after
 
 | To change | Edit |
 | --- | --- |
-| Name, affiliation, email, or academic profiles | `content/profile.json` |
+| Name, email, or academic profiles | `content/profile.json` |
 | Research area introductions and themes | `content/areas.json` |
 | Paper titles, coauthors, venues, and URLs | `content/publications.json` |
 | Research project pages and their GitHub repositories | `content/projects.json` |

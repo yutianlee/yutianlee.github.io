@@ -53,10 +53,9 @@ export function page(profile, { title, description, active, math = false, conten
     <div class="wrap footer-inner">
       <div>
         <h2>Get in touch</h2>
-        <p>${safe(profile.school)}<br>${safe(profile.affiliation)}, ${safe(profile.city)}</p>
+        <a class="footer-email" href="mailto:${safe(profile.email)}">${safe(profile.email)}</a>
       </div>
-      <nav class="footer-links" aria-label="Contact and academic profiles">
-        <a href="mailto:${safe(profile.email)}">${safe(profile.email)} ${external}</a>
+      <nav class="footer-links" aria-label="Academic profiles">
         <a href="${safe(profile.scholar)}">Google Scholar ${external}</a>
         <a href="${safe(profile.orcid)}">ORCID ${external}</a>
         <a href="${safe(profile.github)}">GitHub ${external}</a>
@@ -148,11 +147,10 @@ export function homePage({ profile, areas, notes, byArea }) {
   const featuredNotes = notes.filter(note => note.featured).slice(0, 3);
   const aiExample = notes.find(note => note.area === "ai4math");
   return page(profile, {
-    description: `Mathematics research, short notes, and AI4Math by ${profile.name} of ${profile.affiliation}, ${profile.city}.`,
+    description: `Mathematics research, short notes, and AI4Math by ${profile.name}.`,
     content: `
       <section class="hero wrap" aria-labelledby="home-title">
         <div class="hero-copy">
-          <p class="eyebrow hero-affiliation">${escapeHtml(profile.affiliation)} <span aria-hidden="true">·</span> ${escapeHtml(profile.city)}</p>
           <h1 id="home-title">${escapeHtml(profile.name)}</h1>
           <p class="hero-subtitle">Mathematics &amp; AI4Math</p>
           <p class="hero-description">${escapeHtml(profile.introduction)}</p>
@@ -318,9 +316,9 @@ export function publicationsPage({ profile, publications, projects }) {
 
 function paperLinks(paper, repository, assets = {}) {
   const links = [];
-  if (assets.pdf) links.push(["PDF on GitHub", `${repository}/blob/main/${assets.pdf}`]);
-  if (assets.latex) links.push(["LaTeX source", `${repository}/tree/main/${assets.latex}`]);
-  if (assets.code) links.push(["Supporting files", `${repository}/tree/main/${assets.code}`]);
+  if (repository && assets.pdf) links.push(["PDF on GitHub", `${repository}/blob/main/${assets.pdf}`]);
+  if (repository && assets.latex) links.push(["LaTeX source", `${repository}/tree/main/${assets.latex}`]);
+  if (repository && assets.code) links.push(["Supporting files", `${repository}/tree/main/${assets.code}`]);
   if (paper.arxiv) links.push(["arXiv", paper.arxiv]);
   if (paper.url !== paper.arxiv) links.push([paper.type === "Journal article" ? "Journal" : "Preprint", paper.url]);
   if (paper.openText) links.push(["Open full text", paper.openText]);
@@ -331,12 +329,12 @@ function paperLinks(paper, repository, assets = {}) {
 
 export function projectPage({ profile, publications, paperAssets }, project) {
   const papers = publications.filter(paper => paper.project === project.id);
-  const repository = `${profile.github}/${project.repository}`;
+  const repository = project.repository ? `${profile.github}/${project.repository}` : null;
   return page(profile, {
     title: project.title, description: project.summary, active: "publications", math: true,
     content: `${subhead(project.title, project.summary, [["Publications", "/publications/"]])}
       <div class="wrap project-content">
-        <a class="button button-primary project-repository" href="${escapeHtml(repository)}">GitHub repository ${external}</a>
+        ${repository ? `<a class="button button-primary project-repository" href="${escapeHtml(repository)}">GitHub repository ${external}</a>` : ""}
         ${papers.map(paper => `<section class="project-paper" id="${paper.id}">
           <p class="publication-meta">${escapeHtml(paper.type)} <span aria-hidden="true">·</span> ${paper.year}</p>
           <h2>${escapeHtml(paper.title)}</h2>

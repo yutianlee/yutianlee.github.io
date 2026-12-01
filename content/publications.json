@@ -1,5 +1,53 @@
 [
   {
+    "id": "hot-spots-holder-domains",
+    "title": "Strict hot spots and absence of interior critical points on simply connected planar Hölder domains",
+    "authors": "Yutian Li",
+    "venue": "arXiv:2611.29324",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["spectral-theory"],
+    "project": "hot-spots-holder-domains",
+    "arxiv": "https://arxiv.org/abs/2611.29324",
+    "results": [
+      "On a bounded simply connected planar Hölder domain, every nonzero real eigenfunction for the first positive Neumann eigenvalue has nonvanishing gradient in the interior. Its maximum and minimum occur at the boundary, interpreted through a continuous conformal pullback when the boundary is non-Jordan. The result allows a multiple eigenvalue and includes polygons with reentrant corners.",
+      "When the first positive Neumann eigenspace has dimension two, any real basis defines a global coordinate map onto a domain that is star-shaped about the origin. The paper also gives a Poisson formula for the boundary angular derivative."
+    ],
+    "url": "https://arxiv.org/abs/2611.29324"
+  },
+  {
+    "id": "polygonal-faber-krahn",
+    "title": "A proof of the polygonal Faber–Krahn inequality",
+    "authors": "Yutian Li",
+    "venue": "arXiv:2611.27968",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["spectral-theory"],
+    "project": "polygonal-faber-krahn",
+    "arxiv": "https://arxiv.org/abs/2611.27968",
+    "results": [
+      "For each $n\\geq 3$, the preprint presents a proof that the regular $n$-gon uniquely minimizes the first Dirichlet eigenvalue among simple polygons of prescribed area with at most $n$ sides, up to congruence. It also gives the optimal linear correction for polygons with fewer sides.",
+      "The proof uses a partition into convex cells and a comparison with mixed Dirichlet and Neumann boundary conditions. The paper also derives sharp hexagonal bounds for periodic convex polygonal tilings."
+    ],
+    "url": "https://arxiv.org/abs/2611.27968"
+  },
+  {
+    "id": "neumann-shells",
+    "title": "Pólya’s conjecture for Neumann eigenvalues of spherical shells",
+    "authors": "Yutian Li",
+    "venue": "arXiv:2610.31464",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["spectral-theory"],
+    "project": "polya-eigenvalue-bounds",
+    "arxiv": "https://arxiv.org/abs/2610.31464",
+    "results": [
+      "The number of Neumann eigenvalues below a positive energy strictly exceeds the leading Weyl term for spherical shells in every dimension $d\\geq 2$ and at every radius ratio. In dimension two the paper gives an analytic proof of the circular-annulus inequality of Dai and Sun.",
+      "The proof gives a positive lower bound on the excess over the Weyl term that is uniform in the radius ratio. At high frequencies the excess is at least of boundary order, with a frequency threshold uniform as the shell becomes thin or the hole shrinks."
+    ],
+    "url": "https://arxiv.org/abs/2610.31464"
+  },
+  {
     "id": "polya-shells",
     "title": "Pólya’s conjecture for Dirichlet eigenvalues of spherical shells and Aharonov–Bohm annuli",
     "authors": "Yutian Li",
