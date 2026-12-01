@@ -31,10 +31,35 @@
     "latex": "papers/ramanujan-airy/latex",
     "code": "papers/ramanujan-airy/latex/anc"
   },
+  "stieltjes-wigert-global": {
+    "version": "arXiv:1302.5193v2",
+    "pdf": "papers/stieltjes-wigert-global/paper.pdf",
+    "latex": "papers/stieltjes-wigert-global/latex"
+  },
   "painleve-zeros": {
     "version": "arXiv:2506.03648v1",
     "pdf": "papers/painleve-zeros/paper.pdf",
     "latex": "papers/painleve-zeros/latex"
+  },
+  "painleve-monodromy": {
+    "version": "arXiv:2405.19115v2",
+    "pdf": "papers/painleve-monodromy/paper.pdf",
+    "latex": "papers/painleve-monodromy/latex"
+  },
+  "painleve-poles": {
+    "version": "arXiv:2112.09528v2",
+    "pdf": "papers/painleve-poles/paper.pdf",
+    "latex": "papers/painleve-poles/latex"
+  },
+  "painleve-large-initial-data": {
+    "version": "arXiv:2301.07954v2",
+    "pdf": "papers/painleve-large-initial-data/paper.pdf",
+    "latex": "papers/painleve-large-initial-data/latex"
+  },
+  "painleve-real-initial-data": {
+    "version": "arXiv:1612.01350v2",
+    "pdf": "papers/painleve-real-initial-data/paper.pdf",
+    "latex": "papers/painleve-real-initial-data/latex"
   },
   "continuous-hahn": {
     "version": "arXiv:1906.03521v1",

@@ -24,14 +24,14 @@
   },
   {
     "id": "ramanujan-airy-asymptotics",
-    "title": "Airy expansions for Ramanujan’s function",
-    "summary": "Uniform turning-point asymptotics, positive zeros, and the first correction to the Stieltjes–Wigert edge kernel.",
+    "title": "Stieltjes–Wigert polynomials and Ramanujan’s function",
+    "summary": "Large-degree asymptotics connect Stieltjes–Wigert polynomials with Ramanujan’s function. Airy expansions near the turning point describe the function, its positive zeros, and the edge kernel as q approaches one.",
     "repository": "ramanujan-airy-asymptotics"
   },
   {
     "id": "painleve-i-zero-classification",
-    "title": "Classifying real Painlevé I solutions by their zeros",
-    "summary": "The derivative at a real zero determines asymptotic information about a solution through its Stokes multipliers.",
+    "title": "Painlevé I connection problems",
+    "summary": "How initial values, poles, and zeros determine the behavior of real Painlevé I solutions at negative infinity. The papers make these connections explicit through asymptotic expansions of the Stokes multipliers.",
     "repository": "painleve-i-zero-classification"
   },
   {

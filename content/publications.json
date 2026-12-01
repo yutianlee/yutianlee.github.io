@@ -143,6 +143,54 @@
     "url": "https://doi.org/10.1016/j.cnsns.2026.110183"
   },
   {
+    "id": "painleve-monodromy",
+    "title": "Full asymptotic expansion of monodromy data for the first Painlevé transcendent: applications to connection problems",
+    "authors": "Wen-Gao Long, Yun-Jiang Jiang, and Yu-Tian Li",
+    "venue": "Nonlinearity 38, 035005",
+    "year": 2025,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "painleve-i-zero-classification",
+    "arxiv": "https://arxiv.org/abs/2405.19115",
+    "results": [
+      "Refining the complex WKB method for the Painlevé I Lax pair gives full asymptotic expansions of the Stokes multipliers for large initial data or large pole parameters.",
+      "These expansions give a rigorous derivation of the nonlinear eigenvalue expansions found numerically by Bender, Komijani, and Wang. They also determine the asymptotic locations and Laurent coefficients of the poles of the real tritronquée solution."
+    ],
+    "url": "https://doi.org/10.1088/1361-6544/adaffb"
+  },
+  {
+    "id": "painleve-poles",
+    "title": "Connection problem of the first Painlevé transcendent between poles and negative infinity",
+    "authors": "Wen-Gao Long, Yu-Tian Li, and Qing-hai Wang",
+    "venue": "SIAM Journal on Mathematical Analysis 55(6), 6676–6706",
+    "year": 2023,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "painleve-i-zero-classification",
+    "arxiv": "https://arxiv.org/abs/2112.09528",
+    "results": [
+      "The paper classifies the behavior of real solutions at negative infinity using the position of a real pole and the free coefficient in the Laurent expansion there.",
+      "The paper derives limiting connection formulas for large free coefficients. For the real tritronquée solution it gives asymptotic formulas for the position and free Laurent coefficient of the $n$th real pole as $n$ grows."
+    ],
+    "url": "https://doi.org/10.1137/21M1465251"
+  },
+  {
+    "id": "painleve-large-initial-data",
+    "title": "Connection problem of the first Painlevé transcendents with large initial data",
+    "authors": "Wen-Gao Long and Yu-Tian Li",
+    "venue": "Journal of Physics A: Mathematical and Theoretical 56, 175201",
+    "year": 2023,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "painleve-i-zero-classification",
+    "arxiv": "https://arxiv.org/abs/2301.07954",
+    "results": [
+      "The paper identifies a sequence of curves in the plane of initial values on which solutions are separatrices. The curves separate initial conditions leading to oscillatory and singular behavior toward negative infinity.",
+      "Uniform asymptotics give limiting equations for the curves, with nonlinear eigenvalues growing like a positive constant times $n^{6/5}$ for the $n$th curve."
+    ],
+    "url": "https://doi.org/10.1088/1751-8121/acc620"
+  },
+  {
     "id": "continuous-hahn",
     "title": "Asymptotic approximations of the continuous Hahn polynomials and their zeros",
     "authors": "Li-Hua Cao, Yu-Tian Li, and Yu Lin",
@@ -174,6 +222,22 @@
     "url": "https://doi.org/10.1137/18M1172739"
   },
   {
+    "id": "painleve-real-initial-data",
+    "title": "Real solutions of the first Painlevé equation with large initial data",
+    "authors": "Wen-Gao Long, Yu-Tian Li, Sai-Yu Liu, and Yu-Qiu Zhao",
+    "venue": "Studies in Applied Mathematics 139(4), 505–532",
+    "year": 2017,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "painleve-i-zero-classification",
+    "arxiv": "https://arxiv.org/abs/1612.01350",
+    "results": [
+      "The paper uses uniform asymptotics for the Stokes multipliers to study three regimes of large initial data. It distinguishes oscillatory, separatrix, and singular behavior as the independent variable tends to negative infinity.",
+      "It gives limiting connection formulas and proves a separatrix property that Bender and Komijani had identified numerically."
+    ],
+    "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/sapm.12171"
+  },
+  {
     "id": "subelliptic-heat",
     "title": "Heat kernel asymptotic expansions for the Heisenberg sub-Laplacian and the Grushin operator",
     "authors": "Der-Chen Chang and Yutian Li",
@@ -188,6 +252,22 @@
       "The leading exponential term reflects the sub-Riemannian distance. The prefactor gives further information where the family of shortest paths changes."
     ],
     "url": "https://doi.org/10.1098/rspa.2014.0943"
+  },
+  {
+    "id": "stieltjes-wigert-global",
+    "title": "Global Asymptotics of Stieltjes–Wigert Polynomials",
+    "authors": "Y. T. Li and R. Wong",
+    "venue": "Analysis and Applications 11(5), 1350028",
+    "year": 2013,
+    "type": "Journal article",
+    "areas": ["classical-analysis"],
+    "project": "ramanujan-airy-asymptotics",
+    "arxiv": "https://arxiv.org/abs/1302.5193",
+    "results": [
+      "For fixed $0<q<1$, the paper derives two large-degree formulas for the Stieltjes–Wigert polynomials. One applies on a disk and one outside a smaller disk, so together they cover the complex plane. Both use Ramanujan’s function $A_q$ as the approximant.",
+      "The paper also relates $A_q(x)$ to the classical Airy function as $q\\to 1$ for fixed real $x>1/4$."
+    ],
+    "url": "https://www.worldscientific.com/doi/abs/10.1142/S0219530513500280"
   },
   {
     "id": "grushin-geodesics",
