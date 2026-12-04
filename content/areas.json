@@ -37,9 +37,10 @@
   {
     "id": "number-theory",
     "title": "Number theory",
-    "summary": "Congruences for finite sums, hypergeometric identities, and arithmetic properties of special polynomials.",
-    "description": "Finite sums built from binomial coefficients can satisfy congruences modulo unexpectedly high powers of a prime. I study how exact summation and local arithmetic explain these divisibilities.",
+    "summary": "Diophantine definitions over the rationals, congruences for finite sums, and arithmetic properties of special polynomials.",
+    "description": "I study how polynomial equations characterize the integers among rational numbers, and how exact summation identities explain congruences modulo high powers of a prime.",
     "themes": [
+      {"title": "Diophantine definitions", "text": "Polynomial equations that characterize integers among rational numbers, with bounds on the number of existential variables."},
       {"title": "Supercongruences", "text": "Divisibility of finite sums by high prime powers and its dependence on the parameters."},
       {"title": "Apéry-like polynomials", "text": "Weighted bilinear identities that express polynomial sums through their endpoint values."},
       {"title": "Finite hypergeometric sums", "text": "Transformations that connect combinatorial sums to arithmetic evaluations."}

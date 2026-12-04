@@ -1,5 +1,25 @@
 [
   {
+    "id": "diophantine-integers-19-witnesses",
+    "title": "ℤ is diophantine over ℚ with 19 unknowns",
+    "authors": "Zhi-Wei Sun and Yutian Li",
+    "venue": "Hexagon:2612.00115v1 (December 1, 2026)",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": [
+      "number-theory"
+    ],
+    "project": "diophantine-integers-19-witnesses",
+    "results": [
+      "Using the arithmetic inputs specified in the paper, the preprint gives a polynomial $F_{19}\\in\\mathbb{Z}[X,Y_1,\\ldots,Y_{19}]$ whose equation $F_{19}(x,\\mathbf{y})=0$ has a solution $\\mathbf{y}\\in\\mathbb{Q}^{19}$ exactly when $x\\in\\mathbb{Q}$ is an integer. The 19 rational witnesses are additional to the input $x$, giving 20 variables in total.",
+      "**Record status (December 4, 2026).** The [ℤℚ Diophantine Project comparison](https://github.com/JoseBrox/diophantine-z-q_improvements/blob/234dba486a21d2b83ab5d45f94b4c63096c14e9a/README.md#current-constructions) lists this as the current reported record for the number of variables in a general Diophantine definition of the integers over the rationals: 19 witnesses, or 20 total variables. The degree is unrestricted, and the construction retains the arithmetic inputs specified in the preprint. Smaller counts in the comparison require additional conjectural hypotheses.",
+      "The construction adapts Zhi-Wei Sun’s shared-carrier method, combining a finite Selmer calculation with Bhargava and Burungale’s square-denominator criterion.",
+      "The proof uses the prime-pattern estimates cited from Sun’s earlier work, a height bound obtained through Shimura curves, and the pointwise 2-converse and finiteness implication for elliptic curves with rational two-torsion cited from OpenAI."
+    ],
+    "url": "https://hexagonmath.org/2612.00115v1",
+    "openText": "https://hexagonmath.org/pdf/2612.00115v1"
+  },
+  {
     "id": "hot-spots-holder-domains",
     "title": "Strict hot spots and absence of interior critical points on simply connected planar Hölder domains",
     "authors": "Yutian Li",

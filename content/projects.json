@@ -17,6 +17,11 @@
     "summary": "How the number of sides constrains the smallest Dirichlet eigenvalue of a polygon of given area."
   },
   {
+    "id": "diophantine-integers-19-witnesses",
+    "title": "Diophantine definition of ℤ over ℚ with 19 witnesses",
+    "summary": "Joint work with Zhi-Wei Sun giving 19 rational witnesses, or 20 variables including the input. As of December 4, 2026, this is the current reported record for general Diophantine definitions of ℤ over ℚ, retaining the arithmetic inputs of the preprint."
+  },
+  {
     "id": "apery-supercongruences",
     "title": "Supercongruences for Apéry-like polynomials",
     "summary": "Exact summation identities reduce weighted polynomial sums to endpoint values, where divisibility by prime powers can be checked.",
