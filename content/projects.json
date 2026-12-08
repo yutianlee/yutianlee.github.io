@@ -22,6 +22,12 @@
     "summary": "Joint work with Zhi-Wei Sun giving 19 rational witnesses, or 20 variables including the input. As of December 4, 2026, this is the current reported record for general Diophantine definitions of ℤ over ℚ, retaining the arithmetic inputs of the preprint."
   },
   {
+    "id": "dirichlet-grh-exposition",
+    "title": "Exposition of the Dirichlet GRH",
+    "summary": "Yutian Li’s exposition of Levent Alpöge’s proof of the generalized Riemann hypothesis for Dirichlet L-functions.",
+    "repository": "dirichlet-grh-exposition"
+  },
+  {
     "id": "apery-supercongruences",
     "title": "Supercongruences for Apéry-like polynomials",
     "summary": "Exact summation identities reduce weighted polynomial sums to endpoint values, where divisibility by prime powers can be checked.",

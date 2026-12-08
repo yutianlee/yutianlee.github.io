@@ -317,7 +317,10 @@ export function publicationsPage({ profile, publications, projects }) {
 function paperLinks(paper, repository, assets = {}) {
   const links = [];
   if (repository && assets.pdf) links.push(["PDF on GitHub", `${repository}/blob/main/${assets.pdf}`]);
-  if (repository && assets.latex) links.push(["LaTeX source", `${repository}/tree/main/${assets.latex}`]);
+  if (repository && assets.latex) {
+    const linkType = assets.latex.endsWith(".tex") ? "blob" : "tree";
+    links.push(["LaTeX source", `${repository}/${linkType}/main/${assets.latex}`]);
+  }
   if (repository && assets.code) links.push(["Supporting files", `${repository}/tree/main/${assets.code}`]);
   if (paper.arxiv) links.push(["arXiv", paper.arxiv]);
   if (paper.url !== paper.arxiv) links.push([paper.type === "Journal article" ? "Journal" : "Preprint", paper.url]);

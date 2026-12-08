@@ -1,4 +1,8 @@
 {
+  "dirichlet-grh-exposition": {
+    "pdf": "dirichlet_grh_exposition.pdf",
+    "latex": "dirichlet_grh_exposition.tex"
+  },
   "hot-spots-holder-domains": {
     "version": "arXiv:2611.29324v3",
     "pdf": "papers/hot-spots-holder-domains/paper.pdf",

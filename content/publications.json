@@ -20,6 +20,23 @@
     "openText": "https://hexagonmath.org/pdf/2612.00115v1"
   },
   {
+    "id": "dirichlet-grh-exposition",
+    "title": "Alpöge’s proof of the generalized Riemann hypothesis for Dirichlet L-functions: A detailed exposition",
+    "authors": "Yutian Li",
+    "venue": "Hexagon:2611.01264v1",
+    "year": 2026,
+    "type": "Preprint",
+    "areas": ["number-theory"],
+    "project": "dirichlet-grh-exposition",
+    "results": [
+      "For a Dirichlet character $\\chi$, the generalized Riemann hypothesis says that every zero of $L(s,\\chi)$ in the strip $0<\\operatorname{Re}s<1$ lies on the line $\\operatorname{Re}s=1/2$. The character of conductor one gives the ordinary Riemann hypothesis for the zeta function.",
+      "The analytic reduction turns zero exclusion into a one-sided bound for a weighted sum of prime powers in a residue class. A quadratic twist isolates a hypothetical zero in the Mellin transform of that sum. The sign of a real residue then lets Landau’s theorem rule out the zero.",
+      "The arithmetic argument estimates a Gram determinant built from theta lifts. Divisibility at finite places gives the prime-power contribution, and congruence bounds for Hecke eigenforms control the denominators in the determinant comparison.",
+      "The opening parts assemble the proof of the main theorem. The later parts develop the supporting arithmetic, with references to the corresponding Lean arguments. [Reading guide](https://github.com/yutianlee/dirichlet-grh-exposition#how-to-read-and-check-the-proof) · [Lean repository](https://github.com/lsernau/grh-lean)"
+    ],
+    "url": "https://hexagonmath.org/2611.01264v1"
+  },
+  {
     "id": "hot-spots-holder-domains",
     "title": "Strict hot spots and absence of interior critical points on simply connected planar Hölder domains",
     "authors": "Yutian Li",
